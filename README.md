@@ -1,45 +1,39 @@
-<div dir="rtl">
-
 # ORBIT
 
-برنامج خفيف لويندوز 11 يجمع إعدادات أجهزتك بمكان واحد: الماوس، والكيبورد، والسماعات، والمايك، والإضاءة، وصوت كل برنامج.
+A light Windows 11 app that puts the settings of all your gear in one place: mouse, keyboard, headphones, microphone, lighting and the volume of every app.
 
 **by Omar Alolayan**
 
-## [⬇ حمّل ORBIT](https://github.com/omaer1438-jpg/ORBIT/releases/latest)
+## [⬇ Download ORBIT](https://github.com/omaer1438-jpg/ORBIT/releases/latest)
 
-1. نزّل ملف `ORBIT-0.3.29-win-x64.zip` من الصفحة.
-2. فك الضغط، وشغّل `Orbit.exe`. ما يحتاج تثبيت.
-3. إذا طلعت «Windows protected your PC» اضغط **More info** ثم **Run anyway**. تطلع لأن البرنامج ما عليه توقيع رقمي.
+1. Download `ORBIT-0.3.29-win-x64.zip` from that page.
+2. Unzip it and run `Orbit.exe`. There is nothing to install.
+3. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**. It appears because the app is not code-signed.
 
-زر الإغلاق يخلي البرنامج جنب الساعة. للخروج: كلك يمين على أيقونته ثم **Quit**.
+Closing the window keeps ORBIT next to the clock. To exit, right-click its icon and choose **Quit**.
 
-![السماعة](images/earphones.png)
+![Earphones page](images/earphones.png)
 
-## وش يسوي
-- **السماعة:** 11 صوت جاهز، وتعديل حسب موديل سماعتك من حوالي 6,000 موديل، وضبط بأذنك «Tune by ear»، وصوت خاص لكل لعبة.
-- **المايك:** EQ، وHigh-pass، وDe-esser، وتنظيف الضجيج، وGate، وExpander، وCompressor، وLimiter.
-- **الإضاءة:** لون وتأثير واحد لكل أجهزتك المدعومة، أو حسب خلفيتك.
-- **الماوس والكيبورد:** السرعات والأزرار والماكرو، حسب اللي يدعمه جهازك.
-- **المكسر والبروفايلات:** علو لكل برنامج، وإعدادات تتبدّل مع اللعبة.
+## What it does
 
-## لازم تعرف
-- صوت السماعة ونبرة المايك تحتاج [Equalizer APO](https://sourceforge.net/projects/equalizerapo/) (مجاني).
-- عشان ديسكورد يسمع كل مؤثرات المايك تحتاج [VB-CABLE](https://vb-audio.com/Cable/) (مجاني).
-- مو كل جهاز مدعوم بالكامل. البرنامج يطلّع لك بس الخيارات اللي يقدر عليها جهازك.
-- إعداداتك تنحفظ على جهازك بس.
+- **Headphones:** 11 ready sounds, a correction for about 6,000 measured models, "Tune by ear" to build your own sound, and a separate sound for each game.
+- **Microphone:** EQ, high-pass filter, de-esser, noise removal, noise gate, expander, compressor and limiter.
+- **Lighting:** one colour and effect across your supported devices, or colours taken from your wallpaper.
+- **Mouse and keyboard:** speeds, buttons, key remaps and macros, depending on what your device supports.
+- **Mixer and profiles:** a volume for every app, and settings that switch with the game you open.
 
-</div>
-
-| | |
+| Keyboard | Mouse |
 |---|---|
-| ![Keyboard](images/keyboard.png) | ![Mouse](images/mouse.png) |
+| ![Keyboard page](images/keyboard.png) | ![Mouse page](images/mouse.png) |
 
-![Lighting](images/lighting.png)
+![Lighting page](images/lighting.png)
 
-## English
+## Good to know
 
-ORBIT is a light Windows 11 app that puts your mouse, keyboard, headphones, microphone, lighting and per-app volume in one place. Download the zip from [Releases](https://github.com/omaer1438-jpg/ORBIT/releases/latest), unzip it and run `Orbit.exe`; there is nothing to install. The app is not code-signed, so Windows may ask: More info > Run anyway. Headphone EQ and mic tone need the free Equalizer APO, and sending every mic effect to Discord needs the free VB-CABLE. ORBIT shows only the controls your device supports.
+- Headphone sounds and mic tone need [Equalizer APO](https://sourceforge.net/projects/equalizerapo/) (free).
+- For Discord to hear every mic effect you need [VB-CABLE](https://vb-audio.com/Cable/) (free).
+- Not every device is fully supported. ORBIT shows only the controls your device can really use.
+- Your settings stay on your PC.
 
 ---
 
