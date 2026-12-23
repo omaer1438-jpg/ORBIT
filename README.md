@@ -6,7 +6,7 @@ A light Windows 11 app that puts the settings of all your gear in one place: mou
 
 ## [⬇ Download ORBIT](https://github.com/omaer1438-jpg/ORBIT/releases/latest)
 
-1. Download `ORBIT-0.3.33-win-x64.zip` from that page.
+1. Download `ORBIT-0.3.34-win-x64.zip` from that page.
 2. Unzip it and run `Orbit.exe`. There is nothing to install.
 3. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**. It appears because the app is not code-signed.
 
@@ -41,6 +41,7 @@ Closing the window keeps ORBIT next to the clock. To exit, right-click its icon 
 
 - **A sound preset changes nothing:** Equalizer APO isn't on that device yet. ORBIT shows a "Finish setting up" card that says what is missing. With Bluetooth earbuds such as AirPods, Windows may treat them as new after pairing again: tick them once more.
 - **Discord sounds the same whatever voice you pick:** in Discord, open **Settings › Voice & Video** and turn off **Bypass System Audio Input Processing**.
+- **ORBIT asks to be run as administrator:** that was a mistake in older versions. Get 0.3.34 or newer.
 - **The keyboard's lights don't change:** ORBIT controls lights on keyboards that Windows Dynamic Lighting or OpenRGB knows. Key remaps, macros, hotkeys and game mode work on every keyboard.
 - **A device is missing:** press **Scan devices** on the Devices page. If it still isn't there, press **Settings › Device support › Copy report** and send the text to whoever is helping you. ORBIT itself sends it nowhere.
 
