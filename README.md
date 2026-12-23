@@ -6,7 +6,7 @@ A light Windows 11 app that puts the settings of all your gear in one place: mou
 
 ## [⬇ Download ORBIT](https://github.com/omaer1438-jpg/ORBIT/releases/latest)
 
-1. Download `ORBIT-0.3.30-win-x64.zip` from that page.
+1. Download `ORBIT-0.3.31-win-x64.zip` from that page.
 2. Unzip it and run `Orbit.exe`. There is nothing to install.
 3. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**. It appears because the app is not code-signed.
 
@@ -30,8 +30,10 @@ Closing the window keeps ORBIT next to the clock. To exit, right-click its icon 
 
 ## Good to know
 
-- Headphone sounds and mic tone need [Equalizer APO](https://sourceforge.net/projects/equalizerapo/) (free). Install it, tick your headphones and your mic in the list it shows, then restart the PC once.
-- For Discord to hear every mic effect you need [VB-CABLE](https://vb-audio.com/Cable/) (free).
+- Everything ORBIT needs comes with it, and nothing starts until you turn it on. A "Finish setting up" card shows what your PC still needs.
+- Headphone sounds and mic tone use [Equalizer APO](https://sourceforge.net/projects/equalizerapo/): press **Install**, say Yes to Windows, tick your headphones and your mic, press OK, then restart the PC once.
+- For Discord to hear every mic effect, ORBIT uses [VB-CABLE](https://www.vb-cable.com) by VB-Audio. It is donationware: all participations are welcome.
+- Lights use Windows Dynamic Lighting or [OpenRGB](https://codeberg.org/OpenRGB/OpenRGB); some headsets use [HeadsetControl](https://github.com/Sapd/HeadsetControl); RAM lights use [PawnIO](https://github.com/namazso/PawnIO).
 - Not every device is fully supported. ORBIT shows only the controls your device can really use.
 - Your settings stay on your PC.
 
@@ -43,4 +45,4 @@ Closing the window keeps ORBIT next to the clock. To exit, right-click its icon 
 
 ---
 
-© 2026 Omar Alolayan. All rights reserved. Open-source parts keep their own licenses: [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+© 2026 Omar Alolayan. All rights reserved. Programs and parts by others keep their own licenses: [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). The source code of the GPL programs is on each release page.

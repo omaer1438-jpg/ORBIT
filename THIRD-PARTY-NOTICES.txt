@@ -1,5 +1,12 @@
 ORBIT is (c) 2026 Omar Alolayan, all rights reserved. It includes these open-source parts, which keep their own licenses.
 
+== Programs that come with ORBIT ==
+
+The Tools folder holds Equalizer APO, OpenRGB, HeadsetControl, PawnIO and VB-CABLE as their makers released them. They are
+separate programs under their own licences: see "READ ME.txt", "GPL-2.0.txt" and "GPL-3.0.txt" in that folder. The source code of
+the four GPL programs is next to the ORBIT download (https://github.com/omaer1438-jpg/ORBIT/releases). VB-CABLE is a donationware by
+VB-Audio (www.vb-cable.com): all participations are welcome.
+
 == MIT License ==
 
 - .NET runtime and Windows Presentation Foundation: Copyright (c) .NET Foundation and Contributors (https://github.com/dotnet)
