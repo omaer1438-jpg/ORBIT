@@ -6,7 +6,7 @@ A light Windows 11 app that puts the settings of all your gear in one place: mou
 
 ## [⬇ Download ORBIT](https://github.com/omaer1438-jpg/ORBIT/releases/latest)
 
-1. Download `ORBIT-0.3.31-win-x64.zip` from that page.
+1. Download `ORBIT-0.3.33-win-x64.zip` from that page.
 2. Unzip it and run `Orbit.exe`. There is nothing to install.
 3. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**. It appears because the app is not code-signed.
 
@@ -16,8 +16,8 @@ Closing the window keeps ORBIT next to the clock. To exit, right-click its icon 
 
 ## What it does
 
-- **Headphones:** 11 ready sounds, a correction for about 6,000 measured models, "Tune by ear" to build your own sound, and a separate sound for each game.
-- **Microphone:** EQ, high-pass filter, de-esser, noise removal, noise gate, expander, compressor and limiter.
+- **Headphones:** 15 ready sounds for headsets and 15 for in-ear monitors, all about equally loud, a correction for about 6,000 measured models, "Tune by ear" to build your own sound, and a separate sound for each game.
+- **Microphone:** EQ, high-pass filter, de-esser, noise removal, noise gate, expander, compressor and limiter. They work on the microphone itself, so Discord and games hear them with the input you already use.
 - **Lighting:** one colour and effect across your supported devices, or colours taken from your wallpaper.
 - **Mouse and keyboard:** speeds, buttons, key remaps and macros, depending on what your device supports.
 - **Mixer and profiles:** a volume for every app, and settings that switch with the game you open.
@@ -32,7 +32,7 @@ Closing the window keeps ORBIT next to the clock. To exit, right-click its icon 
 
 - Everything ORBIT needs comes with it, and nothing starts until you turn it on. A "Finish setting up" card shows what your PC still needs.
 - Headphone sounds and mic tone use [Equalizer APO](https://sourceforge.net/projects/equalizerapo/): press **Install**, say Yes to Windows, tick your headphones and your mic, press OK, then restart the PC once.
-- For Discord to hear every mic effect, ORBIT uses [VB-CABLE](https://www.vb-cable.com) by VB-Audio. It is donationware: all participations are welcome.
+- To send a song along with your voice in Discord, ORBIT uses [VB-CABLE](https://www.vb-cable.com) by VB-Audio. It is donationware: all participations are welcome.
 - Lights use Windows Dynamic Lighting or [OpenRGB](https://codeberg.org/OpenRGB/OpenRGB); some headsets use [HeadsetControl](https://github.com/Sapd/HeadsetControl); RAM lights use [PawnIO](https://github.com/namazso/PawnIO).
 - Not every device is fully supported. ORBIT shows only the controls your device can really use.
 - Your settings stay on your PC.
@@ -40,6 +40,7 @@ Closing the window keeps ORBIT next to the clock. To exit, right-click its icon 
 ## Something doesn't work?
 
 - **A sound preset changes nothing:** Equalizer APO isn't on that device yet. ORBIT shows a "Finish setting up" card that says what is missing. With Bluetooth earbuds such as AirPods, Windows may treat them as new after pairing again: tick them once more.
+- **Discord sounds the same whatever voice you pick:** in Discord, open **Settings › Voice & Video** and turn off **Bypass System Audio Input Processing**.
 - **The keyboard's lights don't change:** ORBIT controls lights on keyboards that Windows Dynamic Lighting or OpenRGB knows. Key remaps, macros, hotkeys and game mode work on every keyboard.
 - **A device is missing:** press **Scan devices** on the Devices page. If it still isn't there, press **Settings › Device support › Copy report** and send the text to whoever is helping you. ORBIT itself sends it nowhere.
 

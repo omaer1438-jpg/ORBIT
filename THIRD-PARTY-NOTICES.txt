@@ -57,6 +57,17 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+== Nothing Playground (headset sounds) ==
+
+These headset sounds follow the settings that people of the Nothing community share on Nothing Playground,
+https://playground.nothing.tech (read on 2026-12-23), typed in again as filter values:
+  Everyday - "Everyday Tuning" by Ideru          Hall - "Classical Hall" by EvelynHart
+  Soft     - "Soft Atmosphere" by NoahReed       Rock - "Passionate Rock" by Chris
+  Pop      - "Pop music" by Owen_Wen             EDM  - "EDM Bass Music" by felixsia
+The correction for the Nothing Headphone (1) is ORBIT's own fit through six published curves: three measurements by
+Pragmatic Audio and three settings shared on Nothing Playground (LTT Labs, Ideru).
+ORBIT is not made, checked or endorsed by Nothing.
+
 == Microsoft Edge WebView2 SDK ==
 
 Copyright (C) Microsoft Corporation. All rights reserved.
